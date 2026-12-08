@@ -1,0 +1,11 @@
+# Build output
+build/
+*.apk
+*.idsig
+# Logs from the SDK and the virtual phone
+*.log
+# The signing key. Never publish it: phones only accept updates signed with it.
+release.keystore
+release.keystore.password
+*.keystore
+*.jks
